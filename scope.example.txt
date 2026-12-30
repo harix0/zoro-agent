@@ -1,0 +1,2 @@
+# One IP, CIDR or exact hostname per line
+127.0.0.1
