@@ -1,0 +1,40 @@
+# Engagement: <name>
+
+> Generated template — fill in before any testing.
+> Do not begin active testing while any REQUIRED field is empty.
+
+## Authorization (REQUIRED)
+- Client / owner:
+- Authorizing contact (name, role, email):
+- Authorization reference (SOW / contract / bug-bounty program URL):
+- Asset explicitly listed in scope? (yes/no + where):
+- Start / end (with timezone):
+
+## In scope
+- Public base URL(s):
+- In-scope endpoint list (attach inventory):
+- Internal base URL(s) and the authorized environment they may be reached from:
+- Test identities / accounts:
+
+## Out of scope (REQUIRED)
+- Domains / IPs / services:
+- Third-party providers (FIPs, CDNs, SaaS):
+- Kubernetes cluster discovery / lateral movement:
+- Anything not explicitly listed above:
+
+## Rules of engagement (REQUIRED)
+- Permitted techniques:
+- Prohibited techniques (default: DoS, brute force, destructive writes,
+  persistence, data exfiltration, cloud metadata access, OS command execution):
+- Rate limits:
+- Testing window:
+- State-changing operations require approval? (yes/no):
+- Data-handling constraints:
+
+## Stop / escalation
+- Emergency contact:
+- Stop mechanism:
+- Conditions that trigger an immediate stop:
+
+## Notes
+- Credentials: stored where? (never inline real secrets here)
